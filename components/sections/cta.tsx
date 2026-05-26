@@ -27,14 +27,14 @@ export function CtaSection() {
               Get Started
             </span>
             <h2 className="text-balance text-3xl font-semibold tracking-tight text-white sm:text-4xl md:text-5xl">
-              The Future of Product Building is{" "}
+              The Future of Building is{" "}
               <span className="bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">
-                AI-Native
+                AI-Assisted
               </span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-base text-slate-400 sm:text-lg">
               Explore what Auxora is building — or reach out to connect about
-              AI-native product development and venture collaboration.
+              AI-assisted product development and venture collaboration.
             </p>
 
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

@@ -12,8 +12,8 @@ const visionPoints = [
   },
   {
     icon: Cpu,
-    title: "AI-Native Software",
-    description: "Built with the latest generative AI tooling",
+    title: "Modern Software",
+    description: "User-focused apps built with modern engineering",
   },
   {
     icon: TrendingUp,
@@ -58,13 +58,13 @@ export function VisionSection() {
           <h2 className="text-balance text-3xl font-semibold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl lg:leading-[1.1]">
             Building the Next Wave of{" "}
             <span className="bg-gradient-to-r from-violet-300 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
-              AI-Enabled Products
+              Software Ventures
             </span>
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-400">
             Auxora is just getting started. We&apos;re building a portfolio of
-            AI-native software ventures — each one an experiment in what&apos;s
-            possible when product thinking meets generative AI.
+            software ventures — each one an experiment in what&apos;s possible
+            when product thinking meets AI-assisted development.
           </p>
         </motion.div>
 

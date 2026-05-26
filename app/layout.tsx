@@ -15,18 +15,18 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Auxora Technologies — AI Product Lab",
   description:
-    "Auxora Technologies is an AI Product Lab building software ventures through generative AI, rapid experimentation, and modern engineering.",
+    "Auxora Technologies is an AI Product Lab building software ventures with AI-assisted development tools like Cursor, rapid experimentation, and modern engineering.",
   keywords: [
     "AI Product Lab",
     "AI Venture Studio",
     "Generative AI",
     "Software Ventures",
-    "AI-Native Development",
+    "AI-Assisted Development",
   ],
   openGraph: {
     title: "Auxora Technologies — AI Product Lab",
     description:
-      "Building AI-native products for the future. An AI Product Lab for the next generation.",
+      "Building software ventures with AI-assisted development. An AI Product Lab for the next generation.",
     type: "website",
   },
 };

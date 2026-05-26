@@ -22,7 +22,7 @@ export function ProcessSection() {
         <SectionHeading
           label="Process"
           title="From Idea to Product, at AI Speed"
-          description="Our AI-native approach compresses the traditional product lifecycle — from opportunity to scale."
+          description="Our AI-assisted development approach compresses the traditional product lifecycle — from opportunity to scale."
         />
 
         <div ref={containerRef} className="relative mt-20">

@@ -38,7 +38,7 @@ export function HeroSection() {
             variants={staggerItem}
             className="mt-8 text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[4.25rem]"
           >
-            Building AI-Native Products for the{" "}
+            Building Software Ventures for the{" "}
             <span className="bg-gradient-to-r from-cyan-300 via-blue-400 to-violet-400 bg-clip-text text-transparent">
               Future
             </span>
@@ -48,9 +48,10 @@ export function HeroSection() {
             variants={staggerItem}
             className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-slate-400"
           >
-            Auxora Technologies is an AI Product Lab building software ventures
-            through generative AI, rapid experimentation, and modern engineering.
-            We ship real products — not slide decks.
+            Auxora Technologies is an AI Product Lab that builds and launches
+            real software ventures — using AI-assisted development tools like
+            Cursor, rapid experimentation, and modern engineering. Our products
+            serve users; our edge is how we build.
           </motion.p>
 
           <motion.div
@@ -82,7 +83,7 @@ export function HeroSection() {
             className="mt-16 flex flex-wrap gap-8 border-t border-white/[0.06] pt-8"
           >
             {[
-              { value: "AI-Native", label: "Development" },
+              { value: "AI-Assisted", label: "Development" },
               { value: "Rapid", label: "Experimentation" },
               { value: "Real-World", label: "Deployment" },
             ].map((stat) => (

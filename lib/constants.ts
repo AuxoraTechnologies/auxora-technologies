@@ -9,9 +9,9 @@ export const NAV_LINKS = [
 
 export const CAPABILITIES = [
   {
-    title: "AI-Native Development",
+    title: "AI-Assisted Development",
     description:
-      "Cursor, generative AI coding workflows, and accelerated shipping — building software at the speed of thought.",
+      "Cursor and modern AI coding tools accelerate how we design, build, and ship — not AI features inside every product.",
     icon: "code" as const,
     gradient: "from-cyan-500/20 to-blue-600/10",
   },
@@ -23,9 +23,9 @@ export const CAPABILITIES = [
     gradient: "from-violet-500/20 to-purple-600/10",
   },
   {
-    title: "AI Strategy & Enablement",
+    title: "AI Strategy & Tooling",
     description:
-      "Understanding how AI integrates into real user workflows — not hype, but practical transformation.",
+      "Choosing when and how to use AI in development workflows — practical acceleration, not buzzword-driven builds.",
     icon: "brain" as const,
     gradient: "from-blue-500/20 to-cyan-600/10",
   },
@@ -40,9 +40,9 @@ export const CAPABILITIES = [
 
 export const ABOUT_PILLARS = [
   {
-    title: "AI-Enhanced Development",
+    title: "AI-Assisted Development",
     description:
-      "Generative AI accelerates every stage — from ideation to production-ready code.",
+      "Tools like Cursor accelerate ideation, prototyping, and production-ready code — faster builds, same product focus.",
     icon: "sparkles" as const,
   },
   {
@@ -54,7 +54,7 @@ export const ABOUT_PILLARS = [
   {
     title: "Modern Engineering",
     description:
-      "Next.js, cloud-native architecture, and AI-native tooling for scalable products.",
+      "Next.js, cloud-native architecture, and modern tooling — with AI-assisted workflows where they add speed.",
     icon: "layers" as const,
   },
   {
@@ -74,6 +74,9 @@ export const PRODUCTS = [
     themes: ["Social accountability", "Gamification", "Habit formation"],
     gradient: "from-emerald-500/30 via-cyan-500/20 to-blue-600/30",
     accent: "emerald",
+    href: "https://cicotracker.com",
+    domain: "cicotracker.com",
+    variant: "cico" as const,
   },
   {
     name: "852 Rooms",
@@ -83,6 +86,9 @@ export const PRODUCTS = [
     themes: ["Marketplaces", "Local discovery", "Product-led UX"],
     gradient: "from-violet-500/30 via-blue-500/20 to-cyan-500/30",
     accent: "violet",
+    href: "https://852rooms.com",
+    domain: "852rooms.com",
+    variant: "rooms" as const,
   },
 ] as const;
 
@@ -91,13 +97,13 @@ export const PROCESS_STEPS = [
     step: "01",
     title: "Identify Opportunities",
     description:
-      "Spot gaps in markets where AI-native products can create genuine value.",
+      "Spot gaps in markets where well-built software can create genuine value.",
   },
   {
     step: "02",
-    title: "Build AI-Native Prototypes",
+    title: "Prototype with AI-Assisted Development",
     description:
-      "Rapid prototyping with generative AI workflows — from concept to working software in days.",
+      "Rapid prototyping with tools like Cursor and modern AI workflows — from concept to working software in days.",
   },
   {
     step: "03",

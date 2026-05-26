@@ -29,7 +29,7 @@ export function AboutSection() {
         <SectionHeading
           label="About"
           title="An AI Product Lab for the Next Generation"
-          description="Auxora Technologies builds and launches software products using AI-native development workflows and generative AI tooling — turning ambitious ideas into deployed ventures."
+          description="Auxora Technologies builds and launches software products using AI-assisted development — tools like Cursor, rapid experimentation, and modern engineering. The ventures are user-focused apps; AI powers how we build them."
         />
 
         <motion.div
@@ -66,9 +66,9 @@ export function AboutSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mx-auto mt-16 max-w-3xl text-center text-base leading-relaxed text-slate-400"
         >
-          From generative AI and modern product design to rapid experimentation
-          and scaling what works — Auxora combines strategic thinking with
-          AI-native execution to build software that matters.
+          From AI-assisted tooling and modern product design to rapid
+          experimentation and scaling what works — Auxora combines strategic
+          thinking with accelerated execution to build software that matters.
         </motion.p>
       </div>
     </section>

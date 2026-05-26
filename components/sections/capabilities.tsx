@@ -28,8 +28,8 @@ export function CapabilitiesSection() {
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeading
           label="Capabilities"
-          title="Built with AI. Guided by Strategy. Delivered Through Execution."
-          description="We combine generative AI workflows with product intelligence — accelerating every stage from prototype to production."
+          title="AI-Assisted Development. Guided by Strategy. Delivered Through Execution."
+          description="We use AI tools like Cursor to accelerate how we build — from prototype to production — while keeping product thinking and user needs at the center."
         />
 
         <motion.div
