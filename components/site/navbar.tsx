@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { NAV_LINKS } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
+import { Logo } from "@/components/brand/logo";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -32,15 +32,7 @@ export function Navbar() {
         )}
       >
         <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:h-[4.5rem] lg:px-8">
-          <Link href="#" className="group flex items-center gap-2.5">
-            <div className="relative flex h-8 w-8 items-center justify-center rounded-lg border border-cyan-500/30 bg-cyan-500/10">
-              <span className="text-sm font-bold text-cyan-400">A</span>
-              <div className="absolute inset-0 rounded-lg bg-cyan-400/20 opacity-0 blur-md transition-opacity group-hover:opacity-100" />
-            </div>
-            <span className="text-sm font-semibold tracking-tight text-white">
-              Auxora
-            </span>
-          </Link>
+          <Logo href="#" />
 
           <div className="hidden items-center gap-8 md:flex">
             {NAV_LINKS.map((link) => (

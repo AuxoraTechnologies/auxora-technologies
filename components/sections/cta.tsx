@@ -54,7 +54,7 @@ export function CtaSection() {
                 size="lg"
                 className="h-12 w-full rounded-full border-white/10 bg-white/[0.03] px-8 text-base text-slate-200 backdrop-blur-sm hover:border-white/20 hover:bg-white/[0.06] sm:w-auto"
               >
-                <a href="mailto:hello@auxora.tech">
+                <a href="mailto:inquiry@auxoratechnologies.com">
                   <Mail className="mr-2 h-4 w-4" />
                   Get in Touch
                 </a>
